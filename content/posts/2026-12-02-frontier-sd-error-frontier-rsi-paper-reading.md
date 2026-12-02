@@ -4,7 +4,7 @@ date: 2026-12-02
 draft: false
 tags: ["论文精读", "Agent", "强化学习", "AI自进化", "后训练", "学术调研", "AI趋势"]
 categories: ["paper-reading"]
-summary: "长时程 Agent 常在前段正常、后段卡死，GRPO 只回报成败不指出卡点，OPD 密集反馈又不知从哪教起。人大高瓴与百融云创合作的 FrontierSD 定义『错误前沿』——分隔已掌握前缀与未掌握后缀的位置——教学从这里开始：熵召回加动作支持定位瓶颈，同一 Agent 抽取决策规则，以规则引导分支为教师做局部自蒸馏，规则影响度控制强度与区间，配合全轨迹 GRPO 形成递归自改进循环。Qwen3-4B 在 WebShop 超最强基线 4.3 个百分点、ALFWorld seen 达 93.6%（unseen 91.8%），训练中教学位置后移。本精读拆解定位机制、最近发展区类比及密集监督崩溃的警示。"
+summary: "长时程 Agent 常在前段正常、后段卡死，GRPO 只回报成败不指出卡点，OPD 密集反馈又不知从哪教起。人大高瓴与百融云创合作的 FrontierSD 定义『错误前沿』——分隔已掌握前缀与未掌握后缀的位置——教学从这里开始：熵召回加动作支持定位瓶颈，同一 Agent 抽取决策规则，以规则引导分支为教师做局部自蒸馏，规则影响度控制强度与区间，配合 GRPO 形成递归自改进循环。Qwen3-4B 在 WebShop 超最强基线 4.3 个百分点、ALFWorld seen 达 93.6%（unseen 91.8%），训练中教学位置后移。本精读拆解定位机制、最近发展区类比及密集监督崩溃的警示。"
 ---
 
 > **论文链接**：[Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation (arXiv:2611.40408)](https://arxiv.org/abs/2611.40408)
