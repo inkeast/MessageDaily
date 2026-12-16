@@ -126,9 +126,9 @@ summary: "老厉害解读 Michael Pettis 文章《The real problem with debt is 
 - 被解读文章：Michael Pettis，《The real problem with debt is not a financial crisis》，卡内基国际和平基金会（Carnegie Endowment for International Peace）China Financial Markets 博客，2026 年 11 月（讲者在标题中标注的文章日期为 2026-11-25）。原文链接由讲者放在视频简介中；本文对文章内容的呈现全部来自讲者的口头转述，未直接核对原文。
 - 讲者在视频中口头引用的其他材料（均未给出篇名，本文未核实）：高盛研报（潜在经济增速中枢可能永久性下移）；大摩报告（居民从住房主导去杠杆转向信心主导去杠杆）；RAND 中国地方政府债务报告（地方拖欠企业账款、企业不愿借长期贷款）；CF40 报告（决策层的七个认知困境）。
 - 站内相关文章（同一频道解读）：
-  - RAND 中国地方政府债务报告的解读，对应视频中讲者提到「前两天给大家分享的 RAND 报告」：https://inkeast.github.io/MessageDaily/posts/2026-12-08-laolihai-rand-china-local-government-debt-four-exits/
-  - PIIE 财税报告的解读，涉及居民收入与财政，与本文讨论的居民部门分摊损失相关：https://inkeast.github.io/MessageDaily/posts/2026-12-04-laolihai-piie-why-china-needs-more-income-taxation/
-  - 2026 年 12 月政治局会议解读，与本文结尾讨论的财政纪律整肃与宏观政策取向相关：https://inkeast.github.io/MessageDaily/posts/2026-12-09-laolihai-december-politburo-meeting-2026-review/
+  - RAND 中国地方政府债务报告的解读，对应视频中讲者提到「前两天给大家分享的 RAND 报告」：[链接](https://inkeast.github.io/MessageDaily/posts/2026-12-08-laolihai-rand-china-local-government-debt-four-exits/)
+  - PIIE 财税报告的解读，涉及居民收入与财政，与本文讨论的居民部门分摊损失相关：[链接](https://inkeast.github.io/MessageDaily/posts/2026-12-04-laolihai-piie-why-china-needs-more-income-taxation/)
+  - 2026 年 12 月政治局会议解读，与本文结尾讨论的财政纪律整肃与宏观政策取向相关：[链接](https://inkeast.github.io/MessageDaily/posts/2026-12-09-laolihai-december-politburo-meeting-2026-review/)
 - 文中所有数字与判断均为讲者口径或其转述，本文未做独立核实。
 
 ## ASR 校正表

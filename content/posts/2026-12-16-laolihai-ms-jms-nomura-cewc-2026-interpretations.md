@@ -135,10 +135,10 @@ summary: "讲者归纳三家外资对中央经济工作会议通稿的理解：�
 - 被解读材料：大摩（摩根士丹利）、小摩（摩根大通）、野村三份关于本次中央经济工作会议的研报。讲者在视频简介中提供了三份研报的 Google Drive 下载链接（大摩、小摩、野村各一），属讲者自行分发的非官方渠道；本文未直接获取研报原文，研报中的数字与措辞均为讲者在影片中的转述。
 - 讲者在片中引用的其他机构观点：高盛、花旗、美银关于现房销售改革的看法，德银熊毅关于降息步长的判断，以及未具名内资机构的通稿词频统计，均来自讲者口述，未附原始出处。
 - 同频道往期成文（讲者在片中多次回指「上周五那期影片」「上期影片」「十二月七号政治局会议」及此前分享过的大摩 2027 年展望）：
-  - 讲者个人对本次中央经济工作会议通稿的简评（本片反复引用的「上期影片」）：https://inkeast.github.io/MessageDaily/posts/2026-12-16-laolihai-cewc-2026-review-resident-employment-income/
-  - 同频道对 12 月政治局会议的简评（小摩乐观判断所依据的「以进促稳」即出自该次会议）：https://inkeast.github.io/MessageDaily/posts/2026-12-09-laolihai-december-politburo-meeting-2026-review/
-  - 同频道此前解读大摩 2027 年展望的成文（讲者提到此前分享过大摩的 2027 年展望及「cushion not lift」这一措辞）：https://inkeast.github.io/MessageDaily/posts/2026-11-26-laolihai-ms-2027-china-equity-outlook/
-  - 同频道关于地方政府债务化解路径的成文（可与本文化债置换进度、融资平台存量债务部分对照阅读）：https://inkeast.github.io/MessageDaily/posts/2026-12-08-laolihai-rand-china-local-government-debt-four-exits/
+  - 讲者个人对本次中央经济工作会议通稿的简评（本片反复引用的「上期影片」）：[链接](https://inkeast.github.io/MessageDaily/posts/2026-12-16-laolihai-cewc-2026-review-resident-employment-income/)
+  - 同频道对 12 月政治局会议的简评（小摩乐观判断所依据的「以进促稳」即出自该次会议）：[链接](https://inkeast.github.io/MessageDaily/posts/2026-12-09-laolihai-december-politburo-meeting-2026-review/)
+  - 同频道此前解读大摩 2027 年展望的成文（讲者提到此前分享过大摩的 2027 年展望及「cushion not lift」这一措辞）：[链接](https://inkeast.github.io/MessageDaily/posts/2026-11-26-laolihai-ms-2027-china-equity-outlook/)
+  - 同频道关于地方政府债务化解路径的成文（可与本文化债置换进度、融资平台存量债务部分对照阅读）：[链接](https://inkeast.github.io/MessageDaily/posts/2026-12-08-laolihai-rand-china-local-government-debt-four-exits/)
 - 文中所有数字与判断均为讲者口径或其转述，本文未做独立核实。
 
 ## ASR 校正表

@@ -200,9 +200,9 @@ summary: "讲者逐句对比2026年中央经济工作会议通稿与去年措辞
 - 被解读材料：官方发布的中央经济工作会议通稿全文（讲者称于当日「下午六点」发布），文中通稿原话均为讲者在影片中口述引用，本文未与通稿原文核对。
 - 讲者引用的其他材料：高盛策略研报（讲者转述其对公用事业股票的 underweight 配置观点，讲者表示不理解该配置）；12 月政治局会议通稿（讲者称宏观政策定调与中央经济工作会议通稿「一字不差」）。
 - 站内相关文章：
-  - 同频道「12月政治局会议简评」20261207：https://inkeast.github.io/MessageDaily/posts/2026-12-09-laolihai-december-politburo-meeting-2026-review/ ——本期多处引用该期对「有效」二字、四稳措辞与风险表述删减的分析。
-  - 同频道后续影片「大摩&小摩&野村」解读中央经济工作会议（2026-12-14 上传）：https://inkeast.github.io/MessageDaily/posts/2026-12-16-laolihai-ms-jms-nomura-cewc-2026-interpretations/ ——可对照外资机构对同一份通稿的解读。
-  - 同频道 PIIE「中国为何需要更多所得税」：https://inkeast.github.io/MessageDaily/posts/2026-12-04-laolihai-piie-why-china-needs-more-income-taxation/ ——与本期「两个比重」、二次分配和养老金相关讨论可对照阅读。
+  - 同频道「12月政治局会议简评」20261207：[链接](https://inkeast.github.io/MessageDaily/posts/2026-12-09-laolihai-december-politburo-meeting-2026-review/) ——本期多处引用该期对「有效」二字、四稳措辞与风险表述删减的分析。
+  - 同频道后续影片「大摩&小摩&野村」解读中央经济工作会议（2026-12-14 上传）：[链接](https://inkeast.github.io/MessageDaily/posts/2026-12-16-laolihai-ms-jms-nomura-cewc-2026-interpretations/) ——可对照外资机构对同一份通稿的解读。
+  - 同频道 PIIE「中国为何需要更多所得税」：[链接](https://inkeast.github.io/MessageDaily/posts/2026-12-04-laolihai-piie-why-china-needs-more-income-taxation/) ——与本期「两个比重」、二次分配和养老金相关讨论可对照阅读。
 - 文中所有数字与判断均为讲者口径或其转述，本文未做独立核实。
 
 ## ASR 校正表

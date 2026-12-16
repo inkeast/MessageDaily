@@ -142,8 +142,8 @@ summary: "老厉害完整朗读一位自称北方某市科技系统公务员的�
 - 视频：老厉害「观众投稿分享」20261209：科技系统公务员投稿（YouTube，2026-12-08 上传，时长 28 分 21 秒）——https://www.youtube.com/watch?v=jDzv5JP-W-0
 - 被解读材料：观众通过频道投稿渠道提交的文字稿，讲者称用 Word 统计约九千多字；节目未提供文字版或公开链接，投稿人所述城市、单位、企业与人物均匿名。
 - 站内相关文章：
-  - 同一频道往期「观众投稿」专场，可与本期对照阅读——https://inkeast.github.io/MessageDaily/posts/2026-11-23-laolihai-audience-submissions-media-guarantor-doctor/
-  - 同一频道对 2026 年 12 月政治局会议的解读，可供对照中央层面的宏观与就业政策口径——https://inkeast.github.io/MessageDaily/posts/2026-12-09-laolihai-december-politburo-meeting-2026-review/
+  - 同一频道往期「观众投稿」专场，可与本期对照阅读——[链接](https://inkeast.github.io/MessageDaily/posts/2026-11-23-laolihai-audience-submissions-media-guarantor-doctor/)
+  - 同一频道对 2026 年 12 月政治局会议的解读，可供对照中央层面的宏观与就业政策口径——[链接](https://inkeast.github.io/MessageDaily/posts/2026-12-09-laolihai-december-politburo-meeting-2026-review/)
 - 文中所有数字与判断均为讲者口径或其转述，本文未做独立核实。
 
 ## ASR 校正表
